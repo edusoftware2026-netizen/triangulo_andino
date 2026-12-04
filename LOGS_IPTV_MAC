@@ -1,0 +1,517 @@
+Last login: Thu Dec  3 23:11:46 on ttys001
+mac@Macs-MacBook-Pro ~ % git fetch origin            
+fatal: not a git repository (or any of the parent directories): .git
+mac@Macs-MacBook-Pro ~ % cd edu-free-iptv
+mac@Macs-MacBook-Pro edu-free-iptv % git fetch origin 
+From https://github.com/edusoftware2026-netizen/edu-free-iptv
+ + 7c7c5ec...7a679c7 main       -> origin/main  (forced update)
+mac@Macs-MacBook-Pro edu-free-iptv % git reset --hard origin/main
+HEAD is now at 7a679c7 fix(mac): cerrar VLC al cambiar canal o categoria
+mac@Macs-MacBook-Pro edu-free-iptv % git log --oneline -3
+7a679c7 (HEAD -> main, origin/main, origin/HEAD) fix(mac): cerrar VLC al cambiar canal o categoria
+9f478d9 fix(mac): posicionar VLC dentro de columna TV Live
+00aa7a9 fix(mac): posicionar VLC en columna 3 de TV Live
+mac@Macs-MacBook-Pro edu-free-iptv % cd desktop
+mac@Macs-MacBook-Pro desktop % npm start
+
+> edu-iptv-pro-desktop@1.0.0 start
+> electron .
+
+mac@Macs-MacBook-Pro desktop % git fetch origin            
+remote: Enumerating objects: 17, done.
+remote: Counting objects: 100% (17/17), done.
+remote: Compressing objects: 100% (1/1), done.
+remote: Total 9 (delta 7), reused 9 (delta 7), pack-reused 0 (from 0)
+Unpacking objects: 100% (9/9), 1.52 KiB | 91.00 KiB/s, done.
+From https://github.com/edusoftware2026-netizen/edu-free-iptv
+   7a679c7..5f515e8  main       -> origin/main
+mac@Macs-MacBook-Pro desktop % git reset --hard origin/main
+HEAD is now at 5f515e8 feat(mac): agregar logs en terminal desde inicio de app hasta flujo TV LIVE y VLC
+mac@Macs-MacBook-Pro desktop % npm start
+
+> edu-iptv-pro-desktop@1.0.0 start
+> electron .
+
+[EDU-IPTV][MAIN] main.js loaded, process.platform: darwin
+[EDU-IPTV][MPV] MpvController constructor called, platform: darwin
+[EDU-IPTV][MAIN] app.whenReady registering...
+[EDU-IPTV][MAIN] app is ready, calling createWindow()
+[EDU-IPTV][MAIN] createWindow() called
+[EDU-IPTV][MAIN] workArea: { width: 1236, height: 775 }
+[EDU-IPTV][MAIN] BrowserWindow created, loading file...
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/28244.m3u8',
+  title: 'CL | MEGA HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/28244.m3u8',
+  title: 'CL | MEGA HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464908.m3u8',
+  title: 'BOL : RED UNO LA PAZ HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464908.m3u8',
+  title: 'BOL : RED UNO LA PAZ HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464909.m3u8',
+  title: 'BOL : RED UNO SANTA CRUZ HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464909.m3u8',
+  title: 'BOL : RED UNO SANTA CRUZ HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/428948.m3u8',
+  title: 'PE| AMERICA TV HD OP1',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/428948.m3u8',
+  title: 'PE| AMERICA TV HD OP1',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464908.m3u8',
+  title: 'BOL : RED UNO LA PAZ HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464908.m3u8',
+  title: 'BOL : RED UNO LA PAZ HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464911.m3u8',
+  title: 'BOL : UNITEL LA PAZ HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464911.m3u8',
+  title: 'BOL : UNITEL LA PAZ HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464923.m3u8',
+  title: 'BOL : RED GIGAVISION HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464923.m3u8',
+  title: 'BOL : RED GIGAVISION HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464928.m3u8',
+  title: 'CADENA A | HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464928.m3u8',
+  title: 'CADENA A | HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+2026-12-03 23:56:05.655 Electron Helper (Renderer)[12349:324881] CoreText note: Client requested name ".AppleSDGothicNeoI-Regular", it will get Times-Roman rather than the intended font. All system UI font access should be through proper APIs such as CTFontCreateUIFontForLanguage() or +[NSFont systemFontOfSize:].
+2026-12-03 23:56:05.655 Electron Helper (Renderer)[12349:324881] CoreText note: Set a breakpoint on CTFontLogSystemFontNameRequest to debug.
+2026-12-03 23:56:08.950 Electron Helper (Renderer)[12349:324881] CoreText note: Client requested name ".AppleSDGothicNeoI-Regular", it will get Times-Roman rather than the intended font. All system UI font access should be through proper APIs such as CTFontCreateUIFontForLanguage() or +[NSFont systemFontOfSize:].
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/movie/mercedes%407929/rJMZ6qEvPqDv/554603.mp4',
+  title: '12 Horas para sobrevivir: El Inicio (2018)',
+  box: null,
+  tvMode: false,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 0, y: 0, w: 1280, h: 800, fullscreen: true },
+  tvMode: false
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/movie/mercedes%407929/rJMZ6qEvPqDv/554603.mp4',
+  title: '12 Horas para sobrevivir: El Inicio (2018)',
+  bounds: { x: 0, y: 0, w: 1280, h: 800, fullscreen: true },
+  tvMode: false,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464908.m3u8',
+  title: 'BOL : RED UNO LA PAZ HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464908.m3u8',
+  title: 'BOL : RED UNO LA PAZ HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+   
