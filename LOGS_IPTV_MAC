@@ -514,4 +514,1743 @@ mac@Macs-MacBook-Pro desktop % npm start
   hasMpv: false,
   hasVlc: true
 }
+[EDU-IPTV][MAIN] window-all-closed
+mac@Macs-MacBook-Pro desktop % git fetch origin            
+remote: Enumerating objects: 9, done.
+remote: Counting objects: 100% (9/9), done.
+remote: Compressing objects: 100% (1/1), done.
+remote: Total 5 (delta 4), reused 5 (delta 4), pack-reused 0 (from 0)
+Unpacking objects: 100% (5/5), 782 bytes | 13.00 KiB/s, done.
+From https://github.com/edusoftware2026-netizen/edu-free-iptv
+   5f515e8..57aaa9c  main       -> origin/main
+mac@Macs-MacBook-Pro desktop % git reset --hard origin/main
+HEAD is now at 57aaa9c feat(mac): agregar logs de diagnóstico antes/después de spawn VLC y proxy
+mac@Macs-MacBook-Pro desktop % npm start
+
+> edu-iptv-pro-desktop@1.0.0 start
+> electron .
+
+[EDU-IPTV][MAIN] main.js loaded, process.platform: darwin
+[EDU-IPTV][MPV] MpvController constructor called, platform: darwin
+[EDU-IPTV][MAIN] app.whenReady registering...
+[EDU-IPTV][MAIN] app is ready, calling createWindow()
+[EDU-IPTV][MAIN] createWindow() called
+[EDU-IPTV][MAIN] workArea: { width: 1236, height: 775 }
+[EDU-IPTV][MAIN] BrowserWindow created, loading file...
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464908.m3u8',
+  title: 'BOL : RED UNO LA PAZ HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464908.m3u8',
+  title: 'BOL : RED UNO LA PAZ HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/e4a4c29a29adae51.m3u8
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/e4a4c29a29adae51.m3u8',
+    '--meta-title=BOL : RED UNO LA PAZ HD.',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13263, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13263 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464909.m3u8',
+  title: 'BOL : RED UNO SANTA CRUZ HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464909.m3u8',
+  title: 'BOL : RED UNO SANTA CRUZ HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/5242dea786b771eb.m3u8
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/5242dea786b771eb.m3u8',
+    '--meta-title=BOL : RED UNO SANTA CRUZ HD.',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13291, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13291 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464910.m3u8',
+  title: 'BOL : RED UNO COCHABANBA HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464910.m3u8',
+  title: 'BOL : RED UNO COCHABANBA HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/79d25664e866ad1c.m3u8
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/79d25664e866ad1c.m3u8',
+    '--meta-title=BOL : RED UNO COCHABANBA HD.',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13316, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13316 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464911.m3u8',
+  title: 'BOL : UNITEL LA PAZ HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464911.m3u8',
+  title: 'BOL : UNITEL LA PAZ HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/0ead05bb089bca3d.m3u8
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/0ead05bb089bca3d.m3u8',
+    '--meta-title=BOL : UNITEL LA PAZ HD.',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13341, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13341 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464912.m3u8',
+  title: 'BOL : UNITEL SANTA CRUZ HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464912.m3u8',
+  title: 'BOL : UNITEL SANTA CRUZ HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/a9a95104dafe2698.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/a9a95104dafe2698.ts',
+    '--meta-title=BOL : UNITEL SANTA CRUZ HD.',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13369, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13369 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464913.m3u8',
+  title: 'BOL : UNITEL COCHABANBA HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464913.m3u8',
+  title: 'BOL : UNITEL COCHABANBA HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/5be219be1037fea5.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/5be219be1037fea5.ts',
+    '--meta-title=BOL : UNITEL COCHABANBA HD.',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13394, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13394 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464914.m3u8',
+  title: 'BOL : ATB LA PAZ HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464914.m3u8',
+  title: 'BOL : ATB LA PAZ HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/e7da0235397ef52e.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/e7da0235397ef52e.ts',
+    '--meta-title=BOL : ATB LA PAZ HD.',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13419, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13419 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464915.m3u8',
+  title: 'BOL : ATB SATA CRUZ HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464915.m3u8',
+  title: 'BOL : ATB SATA CRUZ HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/c1568e78eb59eae2.m3u8
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/c1568e78eb59eae2.m3u8',
+    '--meta-title=BOL : ATB SATA CRUZ HD.',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13445, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13445 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464916.m3u8',
+  title: 'BOL : ATB COCHABANBA HD.',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464916.m3u8',
+  title: 'BOL : ATB COCHABANBA HD.',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/ec9f175c973123df.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/ec9f175c973123df.ts',
+    '--meta-title=BOL : ATB COCHABANBA HD.',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13470, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13470 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464917.m3u8',
+  title: 'BOL : RED PAT SANTA CRUZ HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464917.m3u8',
+  title: 'BOL : RED PAT SANTA CRUZ HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/9a3b22ec49274957.m3u8
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/9a3b22ec49274957.m3u8',
+    '--meta-title=BOL : RED PAT SANTA CRUZ HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13496, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13496 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464918.m3u8',
+  title: 'BOL : RED PAT LA PAZ HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464918.m3u8',
+  title: 'BOL : RED PAT LA PAZ HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/1c489625eb4598e4.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/1c489625eb4598e4.ts',
+    '--meta-title=BOL : RED PAT LA PAZ HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13521, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13521 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464920.m3u8',
+  title: 'BOL : BOLIVIA TV 7.2 HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464920.m3u8',
+  title: 'BOL : BOLIVIA TV 7.2 HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/a121178d51e969d2.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/a121178d51e969d2.ts',
+    '--meta-title=BOL : BOLIVIA TV 7.2 HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13568, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13568 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464921.m3u8',
+  title: 'BOL : BOLIVIA TV 7.1 HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464921.m3u8',
+  title: 'BOL : BOLIVIA TV 7.1 HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/3413868ef965c741.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/3413868ef965c741.ts',
+    '--meta-title=BOL : BOLIVIA TV 7.1 HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13597, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13597 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464922.m3u8',
+  title: 'BOLIVIA TV 7.1 | HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464922.m3u8',
+  title: 'BOLIVIA TV 7.1 | HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/49af6f29ac08162e.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/49af6f29ac08162e.ts',
+    '--meta-title=BOLIVIA TV 7.1 | HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13624, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13624 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464923.m3u8',
+  title: 'BOL : RED GIGAVISION HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464923.m3u8',
+  title: 'BOL : RED GIGAVISION HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/ea7b5d9df22d8636.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/ea7b5d9df22d8636.ts',
+    '--meta-title=BOL : RED GIGAVISION HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13651, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13651 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464924.m3u8',
+  title: 'ABYA YALA',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464924.m3u8',
+  title: 'ABYA YALA',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/d1743e3f44d689fc.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/d1743e3f44d689fc.ts',
+    '--meta-title=ABYA YALA',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13677, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13677 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464926.m3u8',
+  title: 'AYNI TV | LP | HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464926.m3u8',
+  title: 'AYNI TV | LP | HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/ebca7614a07785b3.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/ebca7614a07785b3.ts',
+    '--meta-title=AYNI TV | LP | HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13702, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13702 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464927.m3u8',
+  title: 'BOLIVIA TV 7.1 | HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464927.m3u8',
+  title: 'BOLIVIA TV 7.1 | HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/2c7aae978b8ceaae.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/2c7aae978b8ceaae.ts',
+    '--meta-title=BOLIVIA TV 7.1 | HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13727, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13727 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464928.m3u8',
+  title: 'CADENA A | HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464928.m3u8',
+  title: 'CADENA A | HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/ae4ba561ba7b0ebb.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/ae4ba561ba7b0ebb.ts',
+    '--meta-title=CADENA A | HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13752, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13752 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464931.m3u8',
+  title: 'ERBOL | LP | HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464931.m3u8',
+  title: 'ERBOL | LP | HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/186be4b54c0835c1.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/186be4b54c0835c1.ts',
+    '--meta-title=ERBOL | LP | HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13780, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13780 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464936.m3u8',
+  title: 'CADENA A | HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464936.m3u8',
+  title: 'CADENA A | HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/60870150e51a6f3d.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/60870150e51a6f3d.ts',
+    '--meta-title=CADENA A | HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13806, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13806 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464946.m3u8',
+  title: 'TV LATINA | SCZ | HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464946.m3u8',
+  title: 'TV LATINA | SCZ | HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/c1fcacd4a0abfa7b.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/c1fcacd4a0abfa7b.ts',
+    '--meta-title=TV LATINA | SCZ | HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13858, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13858 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464952.m3u8',
+  title: 'BOL : RTP HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464952.m3u8',
+  title: 'BOL : RTP HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/62671f28224c0a39.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/62671f28224c0a39.ts',
+    '--meta-title=BOL : RTP HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13883, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13883 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464948.m3u8',
+  title: 'XTO TV',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464948.m3u8',
+  title: 'XTO TV',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/7cb710976b86cd89.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/7cb710976b86cd89.ts',
+    '--meta-title=XTO TV',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13908, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13908 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464933.m3u8',
+  title: 'DEPORTE TOTAL HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464933.m3u8',
+  title: 'DEPORTE TOTAL HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/9c85bf4e1cec19f9.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/9c85bf4e1cec19f9.ts',
+    '--meta-title=DEPORTE TOTAL HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13935, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13935 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464928.m3u8',
+  title: 'CADENA A | HD',
+  box: { x: 610, y: 56, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/live/mercedes%407929/rJMZ6qEvPqDv/464928.m3u8',
+  title: 'CADENA A | HD',
+  bounds: { x: 610, y: 109, w: 626, h: 691, fullscreen: false },
+  tvMode: true,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/090326258681bf19.ts
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/090326258681bf19.ts',
+    '--meta-title=CADENA A | HD',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--fullscreen',
+    '--no-embedded-video',
+    '--play-and-exit',
+    '--fs-on-top'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 13961, killed: false }
+[EDU-IPTV][MPV] VLC process exited { code: 1, signal: null, pid: 13961 }
+[EDU-IPTV][MAIN] vlcEnded event received
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+2026-12-04 00:51:47.065 Electron Helper (Renderer)[13197:384159] CoreText note: Client requested name ".AppleSDGothicNeoI-Regular", it will get Times-Roman rather than the intended font. All system UI font access should be through proper APIs such as CTFontCreateUIFontForLanguage() or +[NSFont systemFontOfSize:].
+2026-12-04 00:51:47.065 Electron Helper (Renderer)[13197:384159] CoreText note: Set a breakpoint on CTFontLogSystemFontNameRequest to debug.
+2026-12-04 00:51:53.159 Electron Helper (Renderer)[13197:384159] CoreText note: Client requested name ".AppleSDGothicNeoI-Regular", it will get Times-Roman rather than the intended font. All system UI font access should be through proper APIs such as CTFontCreateUIFontForLanguage() or +[NSFont systemFontOfSize:].
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MAIN] player:openVlc called {
+  url: 'http://superxlatino.com:8880/movie/mercedes%407929/rJMZ6qEvPqDv/554607.mp4',
+  title: '72 horas (2026)',
+  box: null,
+  tvMode: false,
+  platform: 'darwin'
+}
+[EDU-IPTV][MAIN] Calling mpv.openVlcFallback {
+  absBounds: { x: 0, y: 0, w: 1280, h: 800, fullscreen: true },
+  tvMode: false
+}
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] openVlcFallback called {
+  url: 'http://superxlatino.com:8880/movie/mercedes%407929/rJMZ6qEvPqDv/554607.mp4',
+  title: '72 horas (2026)',
+  bounds: { x: 0, y: 0, w: 1280, h: 800, fullscreen: true },
+  tvMode: false,
+  hasVlc: true,
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  platform: 'darwin'
+}
+[EDU-IPTV][MPV] VLC path found: /Applications/VLC.app/Contents/MacOS/VLC
+[EDU-IPTV][MPV] Calling ensureLocalProxy...
+[EDU-IPTV][MAIN] mpv.openVlcFallback returned { result: Promise { <pending> } }
+[EDU-IPTV][MPV] ensureLocalProxy done, proxyPort: 52609
+[EDU-IPTV][MPV] Masked stream URL: http://127.0.0.1:52609/stream/ec784636af058e8c.mp4
+[EDU-IPTV][MPV] About to spawn VLC {
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  vlcArgs: [
+    'http://127.0.0.1:52609/stream/ec784636af058e8c.mp4',
+    '--meta-title=72 horas (2026)',
+    '--no-video-title-show',
+    '--http-user-agent=Free-IPTV-Pro/2.0 (Android)',
+    '--http-reconnect',
+    '--no-embedded-video',
+    '--play-and-exit'
+  ]
+}
+[EDU-IPTV][MPV] VLC spawned { pid: 14018, killed: false }
+[EDU-IPTV][MPV] getPaths() called, platform: darwin
+[EDU-IPTV][MPV] getPaths darwin result {
+  mpvPath: '',
+  vlcPath: '/Applications/VLC.app/Contents/MacOS/VLC',
+  hasMpv: false,
+  hasVlc: true
+}
+[EDU-IPTV][MPV] VLC process exited { code: 0, signal: null, pid: 14018 }
+[EDU-IPTV][MAIN] vlcEnded event received
    
